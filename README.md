@@ -1,13 +1,23 @@
 # VietEvidence
 
 **Henry Le · Vietnamese NLP · ONNX · Retrieval evaluation**  
-[Open the dashboard](https://henryledsai.github.io/VietEvidence/) · [Metrics](reports/metrics.json) · [Analysis](src/analysis.py) · [Mobile view](reports/390.png)
+[Open the dashboard](https://henryledsai.github.io/VietEvidence/) · [Metrics](reports/metrics.json) · [Analysis](python/analysis.py) · [Mobile view](reports/390.png)
 
 Which retrieval method can cite the right policy and decline a question the store cannot answer?
 
 Tra cứu 20 chính sách đang hiệu lực bằng tiếng Việt. So sánh tìm kiếm từ khóa và ngữ nghĩa, kiểm tra nguồn và các trường hợp cần từ chối.
 
 [![VietEvidence dashboard](docs/cover.png)](https://henryledsai.github.io/VietEvidence/)
+
+## Research notebook
+
+[Explore the executed notebook](notebooks/study.ipynb) · [SQL](sql/) · [Dashboard source](frontend/)
+
+![Evaluation and error analysis](reports/figures/evaluation.png)
+
+Open the notebook on GitHub to inspect the outputs. To reproduce it locally, use the Python environment below, install `pip install -r notebooks/requirements.txt`, then run `jupyter lab notebooks/study.ipynb` from the repository root.
+
+The Python modules live in `python/`. The pipeline assembles the HTML in `docs/` from the editable frontend and analysis results. Only the generated HTML is excluded from language counts.
 
 ## Findings
 
@@ -49,7 +59,7 @@ python pipeline.py demo
 
 Open http://127.0.0.1:8044 and stop with Ctrl+C. The all command verifies source checksums, runs the analysis, writes reports and the standalone page, then runs pytest. For separate steps, use `python pipeline.py data`, `python pipeline.py build` or `python pipeline.py test`. Timing varies with hardware. The checked-in snapshot was built on a Linux CPU.
 
-The site filters saved queries. For arbitrary Vietnamese input, run `python -m src.analysis` from the repository after setup and data download, then type one query per line. The first data step can download about 600 MB. If neural files are unavailable, lexical retrieval still works. The optional local generation audit uses `python -m pip install llama-cpp-python==0.3.38` before running all. A C++ toolchain may be required. Use the checked-in audit to review the original drafts if rebuilding without generation. Avoid opening untrusted outputs as spreadsheet formulas.
+The site filters saved queries. For arbitrary Vietnamese input, run `python -m python.analysis` from the repository after setup and data download, then type one query per line. The first data step can download about 600 MB. If neural files are unavailable, lexical retrieval still works. The optional local generation audit uses `python -m pip install llama-cpp-python==0.3.38` before running all. A C++ toolchain may be required. Use the checked-in audit to review the original drafts if rebuilding without generation. Avoid opening untrusted outputs as spreadsheet formulas.
 
 For optional browser tests, install Node.js 20+, run `npm install --no-save playwright`, `npx playwright install chromium` and `node tests/ui.cjs`. The test serves docs on a loopback port and refreshes the screenshots. GitHub Pages serves the docs folder on main. The lightweight CI template is in [ci/check.yml](ci/check.yml).
 
@@ -57,4 +67,4 @@ For optional browser tests, install Node.js 20+, run `npm install --no-save play
 
 Fictional store, original synthetic examples and labels. Models are downloaded separately under their upstream terms. [Multilingual E5 small](https://huggingface.co/intfloat/multilingual-e5-small) and [Qwen2.5 0.5B Instruct GGUF](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF). No real store policy or personal data.
 
-Versions, input hashes and sources are in [requirements.txt](requirements.txt) and [project.json](project.json). Typography uses [Manrope](web/manrope.txt).
+Versions, input hashes and sources are in [requirements.txt](requirements.txt) and [project.json](project.json). Typography uses [Manrope](frontend/manrope.txt).
