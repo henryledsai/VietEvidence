@@ -1,6 +1,8 @@
 # VietEvidence
 
-**Henry Le · Vietnamese NLP · ONNX · Retrieval evaluation**  
+**Project owner · [Henry Le](https://github.com/henryledsai)**
+
+Vietnamese NLP · ONNX · Retrieval evaluation
 [Open the dashboard](https://henryledsai.github.io/VietEvidence/) · [Metrics](reports/metrics.json) · [Analysis](python/analysis.py) · [Mobile view](reports/390.png)
 
 Which retrieval method can cite the right policy and decline a question the store cannot answer?
