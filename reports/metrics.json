@@ -1,0 +1,40 @@
+{
+  "methods": {
+    "BM25": {
+      "threshold": 5.063417932304094,
+      "recall5": 0.9333,
+      "mrr10": 0.937,
+      "refusal_precision": 0.6667,
+      "refusal_recall": 0.4,
+      "citation_accuracy": 0.9,
+      "utility": 0.775
+    },
+    "E5": {
+      "threshold": 0.8674964904785156,
+      "recall5": 0.7,
+      "mrr10": 0.6765,
+      "refusal_precision": 0.375,
+      "refusal_recall": 0.9,
+      "citation_accuracy": 0.5,
+      "utility": 0.6
+    },
+    "RRF": {
+      "threshold": 0.03252247488101534,
+      "recall5": 0.9,
+      "mrr10": 0.7956,
+      "refusal_precision": 0.3,
+      "refusal_recall": 0.3,
+      "citation_accuracy": 0.6667,
+      "utility": 0.575
+    }
+  },
+  "latency_ms": [
+    5.431218499325041,
+    28.95165820009424
+  ],
+  "test": 40,
+  "cases": 80,
+  "peak_retrieval_rss_linux_kib": 491100,
+  "drafts": 12,
+  "valid_codes": 12
+}

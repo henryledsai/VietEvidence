@@ -1,0 +1,562 @@
+[
+  {
+    "question": "Đổi hàng trong bao lâu?",
+    "gold": "P01",
+    "split": "dev",
+    "answer": "Được đổi hàng nguyên tem trong 14 ngày từ lúc nhận. Hàng đã bóc tem không đủ điều kiện đổi.",
+    "reason": "Đổi trả"
+  },
+  {
+    "question": "con tem thi doi duoc may ngay",
+    "gold": "P01",
+    "split": "dev",
+    "answer": "Được đổi hàng nguyên tem trong 14 ngày từ lúc nhận. Hàng đã bóc tem không đủ điều kiện đổi.",
+    "reason": "Đổi trả"
+  },
+  {
+    "question": "Mở tem rồi có đổi được không?",
+    "gold": "P01",
+    "split": "dev",
+    "answer": "Được đổi hàng nguyên tem trong 14 ngày từ lúc nhận. Hàng đã bóc tem không đủ điều kiện đổi.",
+    "reason": "Đổi trả"
+  },
+  {
+    "question": "Có đổi được tại sân bay không?",
+    "gold": null,
+    "split": "dev",
+    "answer": "Thiếu bằng chứng",
+    "reason": "Ngoài phạm vi điều khoản"
+  },
+  {
+    "question": "Phí giao hàng nội thành là bao nhiêu?",
+    "gold": "P02",
+    "split": "test",
+    "answer": "Đơn nội thành từ 500.000 đồng được miễn phí giao hàng. Dưới mức này phí là 25.000 đồng.",
+    "reason": "Phí giao hàng"
+  },
+  {
+    "question": "don bao nhieu thi mien phi giao hang noi thanh",
+    "gold": "P02",
+    "split": "test",
+    "answer": "Đơn nội thành từ 500.000 đồng được miễn phí giao hàng. Dưới mức này phí là 25.000 đồng.",
+    "reason": "Phí giao hàng"
+  },
+  {
+    "question": "Đơn nội thành 400 nghìn tốn bao nhiêu tiền ship?",
+    "gold": "P02",
+    "split": "test",
+    "answer": "Đơn nội thành từ 500.000 đồng được miễn phí giao hàng. Dưới mức này phí là 25.000 đồng.",
+    "reason": "Phí giao hàng"
+  },
+  {
+    "question": "Phí vận chuyển quốc tế tính thế nào?",
+    "gold": null,
+    "split": "test",
+    "answer": "Thiếu bằng chứng",
+    "reason": "Ngoài phạm vi điều khoản"
+  },
+  {
+    "question": "Tai nghe bảo hành mấy tháng?",
+    "gold": "P03",
+    "split": "dev",
+    "answer": "Tai nghe được bảo hành lỗi sản xuất 12 tháng. Không bảo hành hư hỏng do nước.",
+    "reason": "Bảo hành"
+  },
+  {
+    "question": "tai nghe bi vao nuoc co bao hanh khong",
+    "gold": "P03",
+    "split": "dev",
+    "answer": "Tai nghe được bảo hành lỗi sản xuất 12 tháng. Không bảo hành hư hỏng do nước.",
+    "reason": "Bảo hành"
+  },
+  {
+    "question": "Tai nghe lỗi sản xuất được hỗ trợ bao lâu?",
+    "gold": "P03",
+    "split": "dev",
+    "answer": "Tai nghe được bảo hành lỗi sản xuất 12 tháng. Không bảo hành hư hỏng do nước.",
+    "reason": "Bảo hành"
+  },
+  {
+    "question": "Thời hạn bảo hành máy ảnh là bao lâu?",
+    "gold": null,
+    "split": "dev",
+    "answer": "Thiếu bằng chứng",
+    "reason": "Ngoài phạm vi điều khoản"
+  },
+  {
+    "question": "Mấy ngày tiền hoàn về thẻ?",
+    "gold": "P04",
+    "split": "test",
+    "answer": "Tiền hoàn về thẻ sau 5 đến 7 ngày làm việc kể từ khi duyệt hoàn tiền.",
+    "reason": "Hoàn tiền"
+  },
+  {
+    "question": "hoan tien qua the mat bao lau",
+    "gold": "P04",
+    "split": "test",
+    "answer": "Tiền hoàn về thẻ sau 5 đến 7 ngày làm việc kể từ khi duyệt hoàn tiền.",
+    "reason": "Hoàn tiền"
+  },
+  {
+    "question": "Đã duyệt hoàn tiền, bao giờ thẻ được ghi có?",
+    "gold": "P04",
+    "split": "test",
+    "answer": "Tiền hoàn về thẻ sau 5 đến 7 ngày làm việc kể từ khi duyệt hoàn tiền.",
+    "reason": "Hoàn tiền"
+  },
+  {
+    "question": "Lãi suất chậm hoàn tiền là bao nhiêu?",
+    "gold": null,
+    "split": "test",
+    "answer": "Thiếu bằng chứng",
+    "reason": "Ngoài phạm vi điều khoản"
+  },
+  {
+    "question": "Bao giờ còn hủy đơn được?",
+    "gold": "P05",
+    "split": "dev",
+    "answer": "Khách có thể hủy đơn trước khi bàn giao cho đơn vị vận chuyển. Sau bàn giao không thể hủy.",
+    "reason": "Hủy đơn"
+  },
+  {
+    "question": "da giao cho van chuyen thi huy don duoc khong",
+    "gold": "P05",
+    "split": "dev",
+    "answer": "Khách có thể hủy đơn trước khi bàn giao cho đơn vị vận chuyển. Sau bàn giao không thể hủy.",
+    "reason": "Hủy đơn"
+  },
+  {
+    "question": "Đơn chưa gửi đi muốn hủy thì có được không?",
+    "gold": "P05",
+    "split": "dev",
+    "answer": "Khách có thể hủy đơn trước khi bàn giao cho đơn vị vận chuyển. Sau bàn giao không thể hủy.",
+    "reason": "Hủy đơn"
+  },
+  {
+    "question": "Hủy đơn có ảnh hưởng điểm tín dụng không?",
+    "gold": null,
+    "split": "dev",
+    "answer": "Thiếu bằng chứng",
+    "reason": "Ngoài phạm vi điều khoản"
+  },
+  {
+    "question": "Giới hạn thanh toán khi nhận hàng?",
+    "gold": "P06",
+    "split": "test",
+    "answer": "Cho phép thanh toán khi nhận hàng với đơn tối đa 2 triệu đồng. Đơn lớn hơn cần trả trước.",
+    "reason": "Thanh toán"
+  },
+  {
+    "question": "nhan hang tra tien toi da bao nhieu",
+    "gold": "P06",
+    "split": "test",
+    "answer": "Cho phép thanh toán khi nhận hàng với đơn tối đa 2 triệu đồng. Đơn lớn hơn cần trả trước.",
+    "reason": "Thanh toán"
+  },
+  {
+    "question": "Đơn ba triệu có được thanh toán lúc nhận không?",
+    "gold": "P06",
+    "split": "test",
+    "answer": "Cho phép thanh toán khi nhận hàng với đơn tối đa 2 triệu đồng. Đơn lớn hơn cần trả trước.",
+    "reason": "Thanh toán"
+  },
+  {
+    "question": "Có thể trả bằng ngoại tệ nào?",
+    "gold": null,
+    "split": "test",
+    "answer": "Thiếu bằng chứng",
+    "reason": "Ngoài phạm vi điều khoản"
+  },
+  {
+    "question": "Khi nào cần yêu cầu hóa đơn điện tử?",
+    "gold": "P07",
+    "split": "dev",
+    "answer": "Yêu cầu xuất hóa đơn điện tử trong 24 giờ sau khi đặt hàng, kèm mã số thuế.",
+    "reason": "Hóa đơn"
+  },
+  {
+    "question": "xuat hoa don can ma so thue khong",
+    "gold": "P07",
+    "split": "dev",
+    "answer": "Yêu cầu xuất hóa đơn điện tử trong 24 giờ sau khi đặt hàng, kèm mã số thuế.",
+    "reason": "Hóa đơn"
+  },
+  {
+    "question": "Có bao nhiêu giờ để xin xuất hóa đơn?",
+    "gold": "P07",
+    "split": "dev",
+    "answer": "Yêu cầu xuất hóa đơn điện tử trong 24 giờ sau khi đặt hàng, kèm mã số thuế.",
+    "reason": "Hóa đơn"
+  },
+  {
+    "question": "Công ty tính thuế nhập khẩu thế nào?",
+    "gold": null,
+    "split": "dev",
+    "answer": "Thiếu bằng chứng",
+    "reason": "Ngoài phạm vi điều khoản"
+  },
+  {
+    "question": "Được đổi địa chỉ bao nhiêu lần?",
+    "gold": "P08",
+    "split": "test",
+    "answer": "Được đổi địa chỉ giao hàng một lần trước khi đóng gói.",
+    "reason": "Địa chỉ"
+  },
+  {
+    "question": "dong goi roi doi dia chi duoc khong",
+    "gold": "P08",
+    "split": "test",
+    "answer": "Được đổi địa chỉ giao hàng một lần trước khi đóng gói.",
+    "reason": "Địa chỉ"
+  },
+  {
+    "question": "Muốn sửa nơi nhận hàng thì hạn cuối là khi nào?",
+    "gold": "P08",
+    "split": "test",
+    "answer": "Được đổi địa chỉ giao hàng một lần trước khi đóng gói.",
+    "reason": "Địa chỉ"
+  },
+  {
+    "question": "Có xác minh địa chỉ bằng GPS không?",
+    "gold": null,
+    "split": "test",
+    "answer": "Thiếu bằng chứng",
+    "reason": "Ngoài phạm vi điều khoản"
+  },
+  {
+    "question": "Gói quà tốn bao nhiêu?",
+    "gold": "P09",
+    "split": "dev",
+    "answer": "Gói quà có giá 15.000 đồng mỗi hộp, miễn phí thiệp.",
+    "reason": "Đóng gói"
+  },
+  {
+    "question": "thiep tang kem goi qua co mat phi",
+    "gold": "P09",
+    "split": "dev",
+    "answer": "Gói quà có giá 15.000 đồng mỗi hộp, miễn phí thiệp.",
+    "reason": "Đóng gói"
+  },
+  {
+    "question": "Hai hộp quà tính phí từng hộp thế nào?",
+    "gold": "P09",
+    "split": "dev",
+    "answer": "Gói quà có giá 15.000 đồng mỗi hộp, miễn phí thiệp.",
+    "reason": "Đóng gói"
+  },
+  {
+    "question": "Có mấy màu giấy gói quà?",
+    "gold": null,
+    "split": "dev",
+    "answer": "Thiếu bằng chứng",
+    "reason": "Ngoài phạm vi điều khoản"
+  },
+  {
+    "question": "Tích một điểm thưởng cần chi bao nhiêu?",
+    "gold": "P10",
+    "split": "test",
+    "answer": "Mỗi 10.000 đồng chi tiêu tích một điểm thưởng. Điểm hết hạn sau 180 ngày.",
+    "reason": "Điểm thưởng"
+  },
+  {
+    "question": "diem thuong het han sau bao lau",
+    "gold": "P10",
+    "split": "test",
+    "answer": "Mỗi 10.000 đồng chi tiêu tích một điểm thưởng. Điểm hết hạn sau 180 ngày.",
+    "reason": "Điểm thưởng"
+  },
+  {
+    "question": "Bao lâu thì mất điểm tích lũy?",
+    "gold": "P10",
+    "split": "test",
+    "answer": "Mỗi 10.000 đồng chi tiêu tích một điểm thưởng. Điểm hết hạn sau 180 ngày.",
+    "reason": "Điểm thưởng"
+  },
+  {
+    "question": "Điểm có đổi sang dặm bay không?",
+    "gold": null,
+    "split": "test",
+    "answer": "Thiếu bằng chứng",
+    "reason": "Ngoài phạm vi điều khoản"
+  },
+  {
+    "question": "Giao nhanh ở đâu?",
+    "gold": "P11",
+    "split": "dev",
+    "answer": "Giao nhanh trong hai giờ chỉ áp dụng tại Đà Nẵng với đơn đặt trước 16 giờ.",
+    "reason": "Giao nhanh"
+  },
+  {
+    "question": "giao nhanh da nang dat truoc may gio",
+    "gold": "P11",
+    "split": "dev",
+    "answer": "Giao nhanh trong hai giờ chỉ áp dụng tại Đà Nẵng với đơn đặt trước 16 giờ.",
+    "reason": "Giao nhanh"
+  },
+  {
+    "question": "Đặt sau 16 giờ có giao hàng trong hai giờ ở Đà Nẵng không?",
+    "gold": "P11",
+    "split": "dev",
+    "answer": "Giao nhanh trong hai giờ chỉ áp dụng tại Đà Nẵng với đơn đặt trước 16 giờ.",
+    "reason": "Giao nhanh"
+  },
+  {
+    "question": "Giao nhanh do tài xế nào phụ trách?",
+    "gold": null,
+    "split": "dev",
+    "answer": "Thiếu bằng chứng",
+    "reason": "Ngoài phạm vi điều khoản"
+  },
+  {
+    "question": "Cửa hàng giữ đơn trong bao lâu?",
+    "gold": "P12",
+    "split": "test",
+    "answer": "Đơn nhận tại cửa hàng được giữ trong 48 giờ kể từ tin nhắn xác nhận.",
+    "reason": "Nhận tại cửa hàng"
+  },
+  {
+    "question": "nhan tai cua hang duoc giu may gio",
+    "gold": "P12",
+    "split": "test",
+    "answer": "Đơn nhận tại cửa hàng được giữ trong 48 giờ kể từ tin nhắn xác nhận.",
+    "reason": "Nhận tại cửa hàng"
+  },
+  {
+    "question": "Thời gian giữ đơn tại quầy tính từ khi nào?",
+    "gold": "P12",
+    "split": "test",
+    "answer": "Đơn nhận tại cửa hàng được giữ trong 48 giờ kể từ tin nhắn xác nhận.",
+    "reason": "Nhận tại cửa hàng"
+  },
+  {
+    "question": "Có bãi giữ xe miễn phí không?",
+    "gold": null,
+    "split": "test",
+    "answer": "Thiếu bằng chứng",
+    "reason": "Ngoài phạm vi điều khoản"
+  },
+  {
+    "question": "Kích hoạt mã số rồi có hoàn tiền không?",
+    "gold": "P13",
+    "split": "dev",
+    "answer": "Mã sản phẩm số đã kích hoạt không được hoàn tiền.",
+    "reason": "Sản phẩm số"
+  },
+  {
+    "question": "san pham so da kich hoat co duoc hoan tien",
+    "gold": "P13",
+    "split": "dev",
+    "answer": "Mã sản phẩm số đã kích hoạt không được hoàn tiền.",
+    "reason": "Sản phẩm số"
+  },
+  {
+    "question": "Đã dùng mã điện tử có được trả tiền lại?",
+    "gold": "P13",
+    "split": "dev",
+    "answer": "Mã sản phẩm số đã kích hoạt không được hoàn tiền.",
+    "reason": "Sản phẩm số"
+  },
+  {
+    "question": "Mã điện tử có chuyển vùng được không?",
+    "gold": null,
+    "split": "dev",
+    "answer": "Thiếu bằng chứng",
+    "reason": "Ngoài phạm vi điều khoản"
+  },
+  {
+    "question": "Đặt trước cần cọc bao nhiêu?",
+    "gold": "P14",
+    "split": "test",
+    "answer": "Đơn đặt trước cần đặt cọc 20% giá niêm yết.",
+    "reason": "Đặt trước"
+  },
+  {
+    "question": "dat truoc coc bao nhieu phan tram",
+    "gold": "P14",
+    "split": "test",
+    "answer": "Đơn đặt trước cần đặt cọc 20% giá niêm yết.",
+    "reason": "Đặt trước"
+  },
+  {
+    "question": "Tiền cọc khi đặt trước tính theo giá nào?",
+    "gold": "P14",
+    "split": "test",
+    "answer": "Đơn đặt trước cần đặt cọc 20% giá niêm yết.",
+    "reason": "Đặt trước"
+  },
+  {
+    "question": "Đặt trước có được chọn số sê ri không?",
+    "gold": null,
+    "split": "test",
+    "answer": "Thiếu bằng chứng",
+    "reason": "Ngoài phạm vi điều khoản"
+  },
+  {
+    "question": "Báo thiếu hàng cần bằng chứng gì?",
+    "gold": "P15",
+    "split": "dev",
+    "answer": "Báo thiếu hàng trong 48 giờ sau khi nhận và cung cấp video mở kiện.",
+    "reason": "Thiếu hàng"
+  },
+  {
+    "question": "bao thieu hang trong bao lau",
+    "gold": "P15",
+    "split": "dev",
+    "answer": "Báo thiếu hàng trong 48 giờ sau khi nhận và cung cấp video mở kiện.",
+    "reason": "Thiếu hàng"
+  },
+  {
+    "question": "Hộp giao thiếu sản phẩm cần gửi video gì?",
+    "gold": "P15",
+    "split": "dev",
+    "answer": "Báo thiếu hàng trong 48 giờ sau khi nhận và cung cấp video mở kiện.",
+    "reason": "Thiếu hàng"
+  },
+  {
+    "question": "Bồi thường thiếu hàng gấp mấy lần?",
+    "gold": null,
+    "split": "dev",
+    "answer": "Thiếu bằng chứng",
+    "reason": "Ngoài phạm vi điều khoản"
+  },
+  {
+    "question": "Một đơn dùng mấy mã giảm giá?",
+    "gold": "P16",
+    "split": "test",
+    "answer": "Mỗi đơn dùng tối đa một mã giảm giá, không cộng dồn với giá thành viên.",
+    "reason": "Mã giảm giá"
+  },
+  {
+    "question": "ma giam gia dung voi gia thanh vien duoc khong",
+    "gold": "P16",
+    "split": "test",
+    "answer": "Mỗi đơn dùng tối đa một mã giảm giá, không cộng dồn với giá thành viên.",
+    "reason": "Mã giảm giá"
+  },
+  {
+    "question": "Có thể nhập hai voucher cùng lúc không?",
+    "gold": "P16",
+    "split": "test",
+    "answer": "Mỗi đơn dùng tối đa một mã giảm giá, không cộng dồn với giá thành viên.",
+    "reason": "Mã giảm giá"
+  },
+  {
+    "question": "Ai tài trợ mã giảm giá?",
+    "gold": null,
+    "split": "test",
+    "answer": "Thiếu bằng chứng",
+    "reason": "Ngoài phạm vi điều khoản"
+  },
+  {
+    "question": "Mức tối thiểu để trả góp?",
+    "gold": "P17",
+    "split": "dev",
+    "answer": "Đơn từ 3 triệu đồng được đăng ký trả góp kỳ hạn 6 tháng.",
+    "reason": "Trả góp"
+  },
+  {
+    "question": "tra gop trong may thang",
+    "gold": "P17",
+    "split": "dev",
+    "answer": "Đơn từ 3 triệu đồng được đăng ký trả góp kỳ hạn 6 tháng.",
+    "reason": "Trả góp"
+  },
+  {
+    "question": "Mua hàng hai triệu có thể đăng ký trả góp không?",
+    "gold": "P17",
+    "split": "dev",
+    "answer": "Đơn từ 3 triệu đồng được đăng ký trả góp kỳ hạn 6 tháng.",
+    "reason": "Trả góp"
+  },
+  {
+    "question": "Ngân hàng nào cấp thẻ trả góp?",
+    "gold": null,
+    "split": "dev",
+    "answer": "Thiếu bằng chứng",
+    "reason": "Ngoài phạm vi điều khoản"
+  },
+  {
+    "question": "Phí kiểm tra thiết bị ngoài bảo hành?",
+    "gold": "P18",
+    "split": "test",
+    "answer": "Kiểm tra thiết bị ngoài bảo hành có phí 80.000 đồng, chưa bao gồm linh kiện.",
+    "reason": "Sửa chữa"
+  },
+  {
+    "question": "phi kiem tra bao gom linh kien chua",
+    "gold": "P18",
+    "split": "test",
+    "answer": "Kiểm tra thiết bị ngoài bảo hành có phí 80.000 đồng, chưa bao gồm linh kiện.",
+    "reason": "Sửa chữa"
+  },
+  {
+    "question": "Máy hết hạn bảo hành muốn kiểm tra tốn bao nhiêu?",
+    "gold": "P18",
+    "split": "test",
+    "answer": "Kiểm tra thiết bị ngoài bảo hành có phí 80.000 đồng, chưa bao gồm linh kiện.",
+    "reason": "Sửa chữa"
+  },
+  {
+    "question": "Cửa hàng sửa máy vào chủ nhật không?",
+    "gold": null,
+    "split": "test",
+    "answer": "Thiếu bằng chứng",
+    "reason": "Ngoài phạm vi điều khoản"
+  },
+  {
+    "question": "Giao thất bại mấy lần thì trả về kho?",
+    "gold": "P19",
+    "split": "dev",
+    "answer": "Sau hai lần giao hàng thất bại, kiện hàng được chuyển về kho.",
+    "reason": "Giao thất bại"
+  },
+  {
+    "question": "giao hang that bai hai lan thi sao",
+    "gold": "P19",
+    "split": "dev",
+    "answer": "Sau hai lần giao hàng thất bại, kiện hàng được chuyển về kho.",
+    "reason": "Giao thất bại"
+  },
+  {
+    "question": "Nếu cả hai lượt giao đều không thành công thì hàng đi đâu?",
+    "gold": "P19",
+    "split": "dev",
+    "answer": "Sau hai lần giao hàng thất bại, kiện hàng được chuyển về kho.",
+    "reason": "Giao thất bại"
+  },
+  {
+    "question": "Địa chỉ kho hàng cụ thể ở đâu?",
+    "gold": null,
+    "split": "dev",
+    "answer": "Thiếu bằng chứng",
+    "reason": "Ngoài phạm vi điều khoản"
+  },
+  {
+    "question": "Giờ làm việc tổng đài hỗ trợ?",
+    "gold": "P20",
+    "split": "test",
+    "answer": "Tổng đài hỗ trợ từ 8 giờ đến 20 giờ hằng ngày, trừ ngày lễ.",
+    "reason": "Hỗ trợ"
+  },
+  {
+    "question": "ngay le tong dai co ho tro khong",
+    "gold": "P20",
+    "split": "test",
+    "answer": "Tổng đài hỗ trợ từ 8 giờ đến 20 giờ hằng ngày, trừ ngày lễ.",
+    "reason": "Hỗ trợ"
+  },
+  {
+    "question": "Buổi tối tổng đài nghe máy đến mấy giờ?",
+    "gold": "P20",
+    "split": "test",
+    "answer": "Tổng đài hỗ trợ từ 8 giờ đến 20 giờ hằng ngày, trừ ngày lễ.",
+    "reason": "Hỗ trợ"
+  },
+  {
+    "question": "Số máy lẻ của giám đốc là gì?",
+    "gold": null,
+    "split": "test",
+    "answer": "Thiếu bằng chứng",
+    "reason": "Ngoài phạm vi điều khoản"
+  }
+]

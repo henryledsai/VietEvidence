@@ -1,0 +1,26 @@
+{
+  "name": "VietEvidence",
+  "description": "Vietnamese policy search with BM25, multilingual E5 and evidence-aware abstention.",
+  "source": "Synthetic policies \u00b7 2025-06-01",
+  "color": "#623aad",
+  "logo": "M9 8H22L27 13V27H9ZM14 15H20M14 20H22",
+  "sources": {
+    "model_qint8_avx512_vnni.onnx": {
+      "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/main/onnx/model_qint8_avx512_vnni.onnx?download=true",
+      "sha256": "dd476dd0c2514e9b9be83aeb3853fac0763e0bdf4a71645407587d77c48a2d88",
+      "optional": true
+    },
+    "tokenizer.json": {
+      "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/main/onnx/tokenizer.json?download=true",
+      "sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+      "optional": true
+    },
+    "qwen.gguf": {
+      "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/main/qwen2.5-0.5b-instruct-q4_k_m.gguf?download=true",
+      "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "optional": true
+    }
+  },
+  "source_date_utc": "2026-12-19",
+  "seed": 42
+}
